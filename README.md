@@ -1,16 +1,18 @@
-## Hi there 👋
-
-<!--
-**aashimaaishani-sys/aashimaaishani-sys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hey there! 👋
+I'm Aashima Aishani an AI & Machine Learning student from India.
+I enjoy building AI projects, learning new technologies, and creating content about AI and personal branding.
+🚀 Currently Working On
+- Python & Flask
+- AI/ML Projects
+- REST APIs
+- Growing my GitHub portfolio
+🛠️ Tools I Use
+- Python
+- Flask
+- Git & GitHub
+- VS Code
+- Canva
+📫 Reach Me
+- 💼 LinkedIn: [linkedin.com/in/yourusername](https://www.linkedin.com/in/aashima-aishani-082285396/)
+- 📧 aashima.aishani@gmail.com
+- 📷 Instagram: @aashima_aishani
